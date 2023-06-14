@@ -1,3 +1,6 @@
+Author: Johannes Schauer Marin Rodrigues <josch@debian.org>
+Description: set the default for ROOT to $DPKG_ROOT
+
 --- a/update-shells
 +++ b/update-shells
 @@ -23,7 +23,7 @@ log() {
