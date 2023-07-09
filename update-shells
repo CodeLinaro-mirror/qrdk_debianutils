@@ -80,7 +80,7 @@ for f in "$TEMPLATE_ETC_FILE" "$PKG_DIR/"*; do
 	while IFS='#' read -r line _; do
 		[ -n "$line" ] || continue
 		PKG_SHELLS="$PKG_SHELLS$line#"
-		realshell=$(dirname "$(dpkg-realpath --root "$ROOT" "$line")")/$(basename "$line")
+		realshell=$(dpkg-realpath --root "$ROOT" "$(dirname "$line")")/$(basename "$line")
 		if [ "$line" != "$realshell" ]; then
 			PKG_SHELLS="$PKG_SHELLS$realshell#"
 		fi
