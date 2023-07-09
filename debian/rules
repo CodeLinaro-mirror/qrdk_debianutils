@@ -129,7 +129,3 @@ prebuild:
 
 
 .PHONY: build build-indep binary binary-arch binary-indep clean prebuild
-
-# Local Variables:
-# mode:Makefile
-# End:

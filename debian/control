@@ -1,8 +1,7 @@
 Source: debianutils
 Section: utils
 Priority: required
-Maintainer: Clint Adams <clint@debian.org>
-Uploaders: Manoj Srivastava <srivasta@debian.org>
+Maintainer: Bastian Germann <bage@debian.org>
 Standards-Version: 4.6.0
 Rules-Requires-Root: no
 Vcs-Git: https://salsa.debian.org/debian/debianutils.git
@@ -22,4 +21,3 @@ Description: Miscellaneous utilities specific to Debian
  The specific utilities included are:
  add-shell installkernel ischroot remove-shell run-parts savelog
  update-shells which
-
