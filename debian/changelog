@@ -1,3 +1,11 @@
+debianutils (5.8-1) unstable; urgency=medium
+
+  * Remove constraints unnecessary since buster (oldstable)
+  * Salvage package (Closes: #1038553)
+  * Apply quilt patches from NMUs
+
+ -- Bastian Germann <bage@debian.org>  Sun, 09 Jul 2023 23:29:29 +0200
+
 debianutils (5.7-0.5) unstable; urgency=medium
 
   * Non-maintainer upload.
