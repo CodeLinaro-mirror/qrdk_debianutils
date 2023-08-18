@@ -12,6 +12,14 @@ ua() {
 		--slave /usr/share/man/sl/man1/which.1.gz which.sl1.gz /usr/share/man/sl/man1/which.debianutils.1.gz
 }
 
+usrmerge(){
+	for p in run-parts tmpfile; do
+		[ -e /usr/bin/$p ] || ln -s /bin/which /usr/bin/$p
+	done
+	[ -e /usr/sbin/installkernel ] || \
+				ln -s /sbin/installkernel /usr/sbin/installkernel
+}
+
 if test -z "$2" && test ! -f "$DPKG_ROOT/etc/shells"
 then
 	cp -pZ "$DPKG_ROOT/usr/share/debianutils/shells" "$DPKG_ROOT/etc/shells" || cp -p "$DPKG_ROOT/usr/share/debianutils/shells" "$DPKG_ROOT/etc/shells"
@@ -21,6 +29,7 @@ case "$1" in
     (configure)
 	update-shells
 	ua
+	usrmerge
     ;;
     (triggered)
 	update-shells
