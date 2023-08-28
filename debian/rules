@@ -32,6 +32,7 @@ build-indep:
 
 build-arch:
 	$(checkdir)
+	dh_autoreconf
 	./configure CFLAGS="$(CFLAGS)" \
 			CPPFLAGS="$(CPPFLAGS)" \
 			LDFLAGS="$(LDFLAGS)" \
@@ -42,6 +43,7 @@ build-arch:
 
 clean:
 	$(checkdir)
+	dh_autoreconf_clean
 	test ! -f Makefile || $(MAKE) distclean
 	$(RM) -rf autom4te.cache
 	$(RM) -r debian/tmp* debianutils*
@@ -122,10 +124,5 @@ define checkdir
 endef
 
 binary:	binary-indep binary-arch
-
-prebuild:
-	autoreconf -fi
-	$(RM) -rf autom4te.cache
-
 
 .PHONY: build build-indep binary binary-arch binary-indep clean prebuild
