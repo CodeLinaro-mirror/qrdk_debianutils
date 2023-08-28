@@ -1,3 +1,15 @@
+debianutils (5.10) unstable; urgency=medium
+
+  * On non-usrmerged systems, correct run-parts/tmpfile links (Closes: #1050725)
+  * ischroot: Do not claim it does not run as non-root (Closes: #914921)
+  * Align the cron file regex with the documentation (Closes: #790027)
+
+  [ Johannes Schauer Marin Rodrigues ]
+  * debian/postinst: add DPKG_ROOT prefix to paths in usrmerge()
+    (Closes: #1050752)
+
+ -- Bastian Germann <bage@debian.org>  Tue, 29 Aug 2023 00:39:28 +0200
+
 debianutils (5.9) unstable; urgency=medium
 
   * Partial translation of which(1) into hungarian (Closes: #1007166)
