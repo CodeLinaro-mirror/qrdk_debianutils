@@ -1,3 +1,28 @@
+debianutils (5.9) unstable; urgency=medium
+
+  * Partial translation of which(1) into hungarian (Closes: #1007166)
+  * Run autoreconf during the build
+  * Drop obsolete dpkg-gencontrol flag -isp
+  * Drop unnecessary CI config file
+  * Revert the package to be format 3.0 (native)
+
+  [ Helmut Grohne ]
+  * Update /etc/shells micropolicy to recommend declarative use (Closes: #1023380)
+
+  [ Bjarni Ingi Gislason ]
+  * Correct manpage macros (Closes: #1039046, #1039070, #1039076, #1039077)
+
+  [ Helge Kreutzmann ]
+  * Update German manpage translation (Closes: #1004496, #1007180)
+
+  [ Américo Monteiro ]
+  * Update Portuguese manpage translation (Closes: #1011106)
+
+  [ Georges Khaznadar ]
+  * Modify post{inst,rm} in order to comply with UsrMerge
+
+ -- Bastian Germann <bage@debian.org>  Mon, 28 Aug 2023 10:51:02 +0200
+
 debianutils (5.8-1) unstable; urgency=medium
 
   * Remove constraints unnecessary since buster (oldstable)
