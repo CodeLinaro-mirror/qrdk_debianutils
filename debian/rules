@@ -114,7 +114,7 @@ endif
 	dpkg-shlibdeps debian/tmp/bin/run-parts \
 			debian/tmp/bin/tempfile \
 			debian/tmp/usr/bin/ischroot
-	dpkg-gencontrol -isp
+	dpkg-gencontrol
 	find debian/tmp -depth -newermt '$(BUILD_DATE)' -print0 | \
 		xargs -0r touch --no-dereference --date='$(BUILD_DATE)'
 	dpkg-deb --root-owner-group --build debian/tmp ..
