@@ -14,7 +14,7 @@ ua() {
 
 usrmerge(){
 	for p in run-parts tmpfile; do
-		[ -e /usr/bin/$p ] || ln -s /bin/which /usr/bin/$p
+		[ -e /usr/bin/$p ] || ln -s /bin/$p /usr/bin/$p
 	done
 	[ -e /usr/sbin/installkernel ] || \
 				ln -s /sbin/installkernel /usr/sbin/installkernel
