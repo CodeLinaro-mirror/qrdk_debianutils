@@ -14,10 +14,10 @@ ua() {
 
 usrmerge(){
 	for p in run-parts tmpfile; do
-		[ -e /usr/bin/$p ] || ln -s /bin/$p /usr/bin/$p
+		[ -e "$DPKG_ROOT/usr/bin/$p" ] || ln -s /bin/$p "$DPKG_ROOT/usr/bin/$p"
 	done
-	[ -e /usr/sbin/installkernel ] || \
-				ln -s /sbin/installkernel /usr/sbin/installkernel
+	[ -e "$DPKG_ROOT/usr/sbin/installkernel" ] || \
+				ln -s /sbin/installkernel "$DPKG_ROOT/usr/sbin/installkernel"
 }
 
 if test -z "$2" && test ! -f "$DPKG_ROOT/etc/shells"
