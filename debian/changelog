@@ -1,3 +1,9 @@
+debianutils (5.11) unstable; urgency=medium
+
+  * postinst: Remove the bogus links that were created in 5.9 and 5.10
+
+ -- Bastian Germann <bage@debian.org>  Tue, 29 Aug 2023 11:06:08 +0200
+
 debianutils (5.10) unstable; urgency=medium
 
   * On non-usrmerged systems, correct run-parts/tmpfile links (Closes: #1050725)

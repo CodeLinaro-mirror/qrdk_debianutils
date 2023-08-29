@@ -12,12 +12,14 @@ ua() {
 		--slave /usr/share/man/sl/man1/which.1.gz which.sl1.gz /usr/share/man/sl/man1/which.debianutils.1.gz
 }
 
-usrmerge(){
-	for p in run-parts tmpfile; do
-		[ -e "$DPKG_ROOT/usr/bin/$p" ] || ln -s /bin/$p "$DPKG_ROOT/usr/bin/$p"
+clean_symlinks() {
+	# debianutils 5.9 and 5.10 added incorrect links in the postinst: #1050784.
+	# Get rid of them again. We do no longer support non-usrmerged systems.
+	# TODO This can be dropped before trixie toolchain freeze but not before Sep 2024.
+	for l in "$DPKG_ROOT/usr/bin/run-parts" "$DPKG_ROOT/bin/tmpfile" "$DPKG_ROOT/usr/bin/tmpfile" "$DPKG_ROOT/usr/sbin/installkernel"
+	do
+		[ ! -L "$l" ] || rm -f "$l"
 	done
-	[ -e "$DPKG_ROOT/usr/sbin/installkernel" ] || \
-				ln -s /sbin/installkernel "$DPKG_ROOT/usr/sbin/installkernel"
 }
 
 if test -z "$2" && test ! -f "$DPKG_ROOT/etc/shells"
@@ -29,7 +31,7 @@ case "$1" in
     (configure)
 	update-shells
 	ua
-	usrmerge
+	clean_symlinks
     ;;
     (triggered)
 	update-shells
