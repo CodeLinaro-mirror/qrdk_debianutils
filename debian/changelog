@@ -8,6 +8,7 @@ debianutils (5.12) unstable; urgency=medium
   * d/tests/smoke: Use 'set -e' in the body of the script.
   * d/source/lintian-overrides: Ignore upstream metadata warning for Debian
     native package.
+  * ischroot.c: Add missing newline in version output.
 
  -- Ileana Dumitrescu <ileanadumitrescu95@gmail.com>  Mon, 04 Sep 2023 15:51:04 +0300
 
