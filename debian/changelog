@@ -1,3 +1,10 @@
+debianutils (5.12) unstable; urgency=medium
+
+  * d/control:
+    - Add myself as maintainer and Niels Thykier as uploader (Closes: #1050806).
+
+ -- Ileana Dumitrescu <ileanadumitrescu95@gmail.com>  Mon, 04 Sep 2023 15:51:04 +0300
+
 debianutils (5.11) unstable; urgency=medium
 
   * postinst: Remove the bogus links that were created in 5.9 and 5.10

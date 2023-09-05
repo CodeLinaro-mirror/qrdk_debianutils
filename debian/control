@@ -1,7 +1,8 @@
 Source: debianutils
 Section: utils
 Priority: required
-Maintainer: Bastian Germann <bage@debian.org>
+Maintainer: Ileana Dumitrescu <ileanadumitrescu95@gmail.com>
+Uploaders: Niels Thykier <niels@thykier.net>
 Standards-Version: 4.6.0
 Build-Depends: debhelper-compat (= 13), po4a
 Rules-Requires-Root: no
