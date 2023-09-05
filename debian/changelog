@@ -5,6 +5,7 @@ debianutils (5.12) unstable; urgency=medium
     - Bump standards version from 4.6.0 to 4.6.2.
   * d/prerm: Make script executable.
   * d/postinst: Use 'set -e' in the body of the script.
+  * d/tests/smoke: Use 'set -e' in the body of the script.
 
  -- Ileana Dumitrescu <ileanadumitrescu95@gmail.com>  Mon, 04 Sep 2023 15:51:04 +0300
 
