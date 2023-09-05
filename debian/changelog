@@ -6,6 +6,8 @@ debianutils (5.12) unstable; urgency=medium
   * d/prerm: Make script executable.
   * d/postinst: Use 'set -e' in the body of the script.
   * d/tests/smoke: Use 'set -e' in the body of the script.
+  * d/source/lintian-overrides: Ignore upstream metadata warning for Debian
+    native package.
 
  -- Ileana Dumitrescu <ileanadumitrescu95@gmail.com>  Mon, 04 Sep 2023 15:51:04 +0300
 
