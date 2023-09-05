@@ -9,6 +9,7 @@ debianutils (5.12) unstable; urgency=medium
   * d/source/lintian-overrides: Ignore upstream metadata warning for Debian
     native package.
   * ischroot.c: Add missing newline in version output.
+  * ischroot.1: Fix to say detection is possible for exit status 0.
 
  -- Ileana Dumitrescu <ileanadumitrescu95@gmail.com>  Mon, 04 Sep 2023 15:51:04 +0300
 
