@@ -414,7 +414,7 @@ static int open_tmpfile_rw(void)
 }
 #else
 static char tmpfile_path[] = "/tmp/run-parts.stdin.XXXXXX";
-static int cleanup_tmpfile(void)
+static void cleanup_tmpfile(void)
 {
 	unlink(tmpfile_path);
 }
