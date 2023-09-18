@@ -1,8 +1,12 @@
 debianutils (5.13) unstable; urgency=medium
 
+  [ Ileana Dumitrescu ]
   * acinclude.m4: Bump DEBIANUTILS_VERSION from 5.8 to 5.13.
   * d/tests/smoke: Update autopkgtest to be more robust.
   * d/tests/control: Remove superficial restriction.
+
+  [ Alexey Sokolov ]
+  * run-parts.c: Fix build with clang on darwin.
 
  -- Ileana Dumitrescu <ileanadumitrescu95@gmail.com>  Wed, 13 Sep 2023 16:44:14 +0300
 
