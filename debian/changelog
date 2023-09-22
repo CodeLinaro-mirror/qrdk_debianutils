@@ -7,6 +7,7 @@ debianutils (5.14) UNRELEASED; urgency=medium
   * d/tests/smoke: Remove unnecessary redirection of stderr to stdout.
   * d/rules: Rewrite for dh.
   * d/control: Add {misc:Depends} to debianutils Depends.
+  * d/prerm, d/postrm, d/postinst: Add in debhelper token.
 
  -- Ileana Dumitrescu <ileanadumitrescu95@gmail.com>  Tue, 19 Sep 2023 21:35:25 +0300
 
