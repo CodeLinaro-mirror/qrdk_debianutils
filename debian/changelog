@@ -5,6 +5,7 @@ debianutils (5.14) UNRELEASED; urgency=medium
     - Send --help information to stdout, not stderr.
     - Change mask from int to unsigned int.
   * d/tests/smoke: Remove unnecessary redirection of stderr to stdout.
+  * d/rules: Rewrite for dh.
 
  -- Ileana Dumitrescu <ileanadumitrescu95@gmail.com>  Tue, 19 Sep 2023 21:35:25 +0300
 
