@@ -12,6 +12,7 @@ Vcs-Browser: https://salsa.debian.org/debian/debianutils
 Package: debianutils
 Architecture: any
 Pre-Depends: ${shlibs:Depends}
+Depends: ${misc:Depends}
 Essential: yes
 Multi-Arch: foreign
 Breaks: printer-driver-pnm2ppa (<< 1.13-12), x11-common (<< 1:7.7+23~), ifupdown (<< 0.8.36+nmu1)
