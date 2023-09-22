@@ -6,7 +6,7 @@ cd ${AUTOPKGTEST_TMP}
 
 # Testing run-parts
 run-parts --version
-run-parts --help 2>&1
+run-parts --help
 
 mkdir Run-parts && cd Run-parts
 touch file executable1
@@ -28,7 +28,7 @@ run-parts --report --reverse .
 
 # Testing which
 mkdir ../Which && cd ../Which
-which sh 2>&1
+which sh
 
 PATH="$PATH:/tmp"
 cp /usr/bin/which /tmp
