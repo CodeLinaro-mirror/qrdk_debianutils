@@ -92,7 +92,7 @@ void version()
 
 void usage()
 {
-  fprintf(stderr, "Usage: run-parts [OPTION]... DIRECTORY\n"
+  printf("Usage: run-parts [OPTION]... DIRECTORY\n"
 	  "      --test          print script names which would run, but don't run them.\n"
 	  "      --list          print names of all valid files (can not be used with\n"
 	  "                      --test)\n"
@@ -119,7 +119,7 @@ void usage()
  */
 void set_umask()
 {
-  int mask, result;
+  unsigned int mask, result;
 
   result = sscanf(optarg, "%o", &mask);
   if ((result != 1) || (mask > 07777) || (mask < 0)) {
