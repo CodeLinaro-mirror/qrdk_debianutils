@@ -1,3 +1,9 @@
+debianutils (5.14) UNRELEASED; urgency=medium
+
+  * acinclude.m4: Bump DEBIANUTILS_VERSION from 5.13 to 5.14.
+
+ -- Ileana Dumitrescu <ileanadumitrescu95@gmail.com>  Tue, 19 Sep 2023 21:35:25 +0300
+
 debianutils (5.13) unstable; urgency=medium
 
   [ Ileana Dumitrescu ]
