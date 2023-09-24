@@ -27,8 +27,7 @@ export NO_PKG_MANGLE=1
 %:
 	dh $@
 
-override_dh_auto_install:
-	dh_auto_install
+execute_after_dh_auto_install:
 	$(INSTALL_DIR) $(INSTALL_LOC)/bin \
 		       $(INSTALL_LOC)/sbin \
 		       $(INSTALL_LOC)/usr/share/$(PACKAGE)/shells.d \
@@ -54,16 +53,13 @@ else
 	   $(INSTALL_LOC)/usr/share/man/man8/installkernel.8
 endif
 
-override_dh_installdocs:
-	dh_installdocs
+execute_after_dh_installdocs:
 	$(INSTALL_FILE) debian/README.shells $(INSTALL_LOC)/usr/share/doc/$(PACKAGE)/README.shells
 
-override_dh_installchangelogs:
-	dh_installchangelogs
+execute_after_dh_installchangelogs:
 	$(INSTALL_FILE) CHANGELOG $(INSTALL_LOC)/usr/share/doc/$(PACKAGE)/changelog
 	$(INSTALL_FILE) debian/changelog $(INSTALL_LOC)/usr/share/doc/$(PACKAGE)/changelog.Debian
 
-override_dh_installman:
-	dh_installman
+execute_after_dh_installman:
 	mv $(INSTALL_LOC)/usr/share/man/man1/which.1 $(INSTALL_LOC)/usr/share/man/man1/which.$(PACKAGE).1
 	for i in de es fr it ja pl pt sl; do mv $(INSTALL_LOC)/usr/share/man/$${i}/man1/which.1 $(INSTALL_LOC)/usr/share/man/$${i}/man1/which.$(PACKAGE).1; done
