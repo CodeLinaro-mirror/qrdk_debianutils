@@ -15,12 +15,6 @@ INSTALL_PROGRAM = $(INSTALL) -p    -m  755
 INSTALL_SCRIPT  = $(INSTALL) -p    -m  755
 INSTALL_DIR     = $(INSTALL) -p -d -m  755
 
-STRIP=strip
-
-ifneq ($(DEB_BUILD_GNU_TYPE),$(DEB_HOST_GNU_TYPE))
-STRIP=$(DEB_HOST_GNU_TYPE)-strip
-endif
-
 # don't create translation tarball (useful for Ubuntu)
 export NO_PKG_MANGLE=1
 
@@ -38,13 +32,6 @@ execute_after_dh_auto_install:
 	   $(INSTALL_LOC)/usr/bin/tempfile \
 	   $(INSTALL_LOC)/bin/
 	$(INSTALL_FILE) debian/shells $(INSTALL_LOC)/usr/share/$(PACKAGE)
-
-ifeq (,$(findstring nostrip,$(DEB_BUILD_OPTIONS)))
-	$(STRIP) --remove-section=.comment --remove-section=.note \
-		$(INSTALL_LOC)/bin/run-parts \
-		$(INSTALL_LOC)/bin/tempfile \
-	   	$(INSTALL_LOC)/usr/bin/ischroot
-endif
 
 ifeq ($(DEB_HOST_ARCH_OS),linux)
 	mv $(INSTALL_LOC)/usr/sbin/installkernel $(INSTALL_LOC)/sbin/
