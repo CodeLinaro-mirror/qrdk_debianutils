@@ -11,6 +11,7 @@ debianutils (5.14) UNRELEASED; urgency=medium
   * d/docs: Move d/README.shells install here.
   * d/which: Rename to which.debianutils.
   * d/which.1: Rename to which.debianutils.1.
+  * CHANGELOG: Merge entries with d/changelog.
 
  -- Ileana Dumitrescu <ileanadumitrescu95@gmail.com>  Tue, 19 Sep 2023 21:35:25 +0300
 
@@ -179,19 +180,22 @@ debianutils (5.4-2) unstable; urgency=medium
 
 debianutils (5.4-1) unstable; urgency=medium
 
-  * New upstream version:
-    - add-shell, remove-shell, update-shells: restore busybox
-      compatibility thanks to Johannes Schauer Marin Rodrigues.
-      closes: #992695.
-    - which: change the deprecation warning so people won't need
-      to read the man page.  closes: #992383.
+  * add-shell, remove-shell, update-shells: create /etc/shells with
+    default SELinux context, by Christian Göttsche.
+  * add-shell, remove-shell, update-shells: fall back to
+    busybox-compatible arguments if certain calls fail, thanks to
+    Johannes Schauer Marin Rodrigues. closes: #992695.
+  * which: directly recommend `command -v` in the deprecation warning, so
+    people won't need to read the man page. closes: #992383.
 
  -- Clint Adams <clint@debian.org>  Sun, 22 Aug 2021 12:24:58 -0400
 
 debianutils (5.3-1) unstable; urgency=medium
 
-  * New upstream version
-    - * update-shells, update-shells.8: multiple fixes.  closes: #992559.
+  * update-shells: multiple fixes, thanks to Helmut Grohne for the
+    patch and Guillem Jover and Johannes Schauer for testing.
+  * update-shells.8: FILES section from Helmut Grohne, suggested by
+    Guillem Jover. closes: #992559.
   * Add NEWS.Debian with text from Christoph Anton Mitterer and
     Michael Gold.  closes: #992383, #992466.
 
@@ -205,7 +209,7 @@ debianutils (5.2-2) unstable; urgency=medium
 
 debianutils (5.2-1) unstable; urgency=medium
 
-  * New upstream version.
+  * savelog: use `command -v` instead of `which`, since `which` is deprecated.
 
  -- Clint Adams <clint@debian.org>  Thu, 19 Aug 2021 06:43:02 -0400
 
@@ -233,7 +237,7 @@ debianutils (5.0.1-2) unstable; urgency=medium
 
 debianutils (5.0.1-1) unstable; urgency=medium
 
-  * which: fix punctuation.
+  * which: fix punctuation for Brown-paper-bag.
 
  -- Clint Adams <clint@debian.org>  Tue, 17 Aug 2021 17:53:04 -0400
 

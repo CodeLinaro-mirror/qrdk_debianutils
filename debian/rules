@@ -35,7 +35,3 @@ else
 	rm $(INSTALL_LOC)/usr/sbin/installkernel \
 	   $(INSTALL_LOC)/usr/share/man/man8/installkernel.8
 endif
-
-execute_after_dh_installchangelogs:
-	$(INSTALL_FILE) CHANGELOG $(INSTALL_LOC)/usr/share/doc/$(PACKAGE)/changelog
-	$(INSTALL_FILE) debian/changelog $(INSTALL_LOC)/usr/share/doc/$(PACKAGE)/changelog.Debian
