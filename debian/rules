@@ -23,7 +23,6 @@ execute_after_dh_auto_install:
 	$(INSTALL_DIR) $(INSTALL_LOC)/bin \
 		       $(INSTALL_LOC)/sbin \
 		       $(INSTALL_LOC)/usr/share/$(PACKAGE)/shells.d \
-		       $(INSTALL_LOC)/usr/share/doc/$(PACKAGE) \
 		       $(INSTALL_LOC)/usr/share/$(PACKAGE)
 	mv $(INSTALL_LOC)/usr/bin/which $(INSTALL_LOC)/usr/bin/which.$(PACKAGE)
 	mv $(INSTALL_LOC)/usr/bin/run-parts \
@@ -37,9 +36,6 @@ else
 	rm $(INSTALL_LOC)/usr/sbin/installkernel \
 	   $(INSTALL_LOC)/usr/share/man/man8/installkernel.8
 endif
-
-execute_after_dh_installdocs:
-	$(INSTALL_FILE) debian/README.shells $(INSTALL_LOC)/usr/share/doc/$(PACKAGE)/README.shells
 
 execute_after_dh_installchangelogs:
 	$(INSTALL_FILE) CHANGELOG $(INSTALL_LOC)/usr/share/doc/$(PACKAGE)/changelog
