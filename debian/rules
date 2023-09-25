@@ -39,7 +39,3 @@ endif
 execute_after_dh_installchangelogs:
 	$(INSTALL_FILE) CHANGELOG $(INSTALL_LOC)/usr/share/doc/$(PACKAGE)/changelog
 	$(INSTALL_FILE) debian/changelog $(INSTALL_LOC)/usr/share/doc/$(PACKAGE)/changelog.Debian
-
-execute_after_dh_installman:
-	mv $(INSTALL_LOC)/usr/share/man/man1/which.1 $(INSTALL_LOC)/usr/share/man/man1/which.$(PACKAGE).1
-	set -e; for i in de es fr it ja pl pt sl; do mv $(INSTALL_LOC)/usr/share/man/$${i}/man1/which.1 $(INSTALL_LOC)/usr/share/man/$${i}/man1/which.$(PACKAGE).1; done

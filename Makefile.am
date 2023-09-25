@@ -15,5 +15,5 @@ dist_sbin_SCRIPTS = installkernel add-shell remove-shell update-shells
 
 dist_man_MANS = run-parts.8 \
 	   installkernel.8 savelog.8 \
-	   tempfile.1 which.1 add-shell.8 \
+	   tempfile.1 which.debianutils.1 add-shell.8 \
 	   remove-shell.8 update-shells.8 ischroot.1
