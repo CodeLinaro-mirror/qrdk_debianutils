@@ -24,7 +24,6 @@ execute_after_dh_auto_install:
 		       $(INSTALL_LOC)/sbin \
 		       $(INSTALL_LOC)/usr/share/$(PACKAGE)/shells.d \
 		       $(INSTALL_LOC)/usr/share/$(PACKAGE)
-	mv $(INSTALL_LOC)/usr/bin/which $(INSTALL_LOC)/usr/bin/which.$(PACKAGE)
 	mv $(INSTALL_LOC)/usr/bin/run-parts \
 	   $(INSTALL_LOC)/usr/bin/tempfile \
 	   $(INSTALL_LOC)/bin/

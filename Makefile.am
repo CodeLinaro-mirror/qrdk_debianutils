@@ -9,7 +9,7 @@ run_parts_SOURCES = run-parts.c
 tempfile_SOURCES = tempfile.c
 ischroot_SOURCES = ischroot.c
 
-dist_bin_SCRIPTS = which savelog
+dist_bin_SCRIPTS = which.debianutils savelog
 
 dist_sbin_SCRIPTS = installkernel add-shell remove-shell update-shells
 

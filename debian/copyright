@@ -39,10 +39,10 @@ License: GPL-2+
  redistributed under the terms of the GNU GPL, Version 2 or later,
  found on Debian systems in the file /usr/share/common-licenses/GPL-2.
 
-Files: which
+Files: which.debianutils
 Copyright: public-domain
 License: public-domain
- which is in the public domain.
+ which.debianutils is in the public domain.
 
 Files: savelog
 Copyright:
