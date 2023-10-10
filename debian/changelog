@@ -1,4 +1,4 @@
-debianutils (5.14) UNRELEASED; urgency=medium
+debianutils (5.14) unstable; urgency=medium
 
   * acinclude.m4: Bump DEBIANUTILS_VERSION from 5.13 to 5.14.
   * d/run-parts.c:
@@ -6,6 +6,7 @@ debianutils (5.14) UNRELEASED; urgency=medium
     - Change mask from int to unsigned int.
   * d/tests/smoke: Remove unnecessary redirection of stderr to stdout.
   * d/rules: Rewrite for dh.
+    - Thanks to Niels Thykier for help with this.
   * d/control: Add {misc:Depends} to debianutils Depends.
   * d/prerm, d/postrm, d/postinst: Add in debhelper token.
   * d/docs: Move d/README.shells install here.
