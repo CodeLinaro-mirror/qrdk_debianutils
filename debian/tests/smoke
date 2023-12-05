@@ -42,6 +42,25 @@ fi
 
 which fakeCommand 2>&1 || echo "Success! 'which fakeCommand' does not exist"
 
+which -s fakeCommand || echo "Success! 'which -s fakeCommand' does not exist"
+which -s fakeCommand &> error_output.txt
+error_length=$(wc -l error_output.txt)
+if [ "$error_length" = "0 error_output.txt" ]; then
+	echo "Success! 'which -s fakeCommand' does not print error output"
+fi
+
+which -s which &> standard_output.txt
+standard_length=$(wc -l standard_output.txt)
+if [ "$standard_length" = "0 standard_output.txt" ]; then
+	echo "Success! 'which -s which' does not print standard output"
+fi
+
+which -sa which &> standard_all_output.txt
+standard_all_length=$(wc -l standard_all_output.txt)
+if [ "$standard_all_length" = "0 standard_all_output.txt" ]; then
+	echo "Success! 'which -sa which' does not print standard output"
+fi
+
 which -f sh 2>&1 || echo "Success! '-f' is an invalid option"
 
 # Testing ischroot
