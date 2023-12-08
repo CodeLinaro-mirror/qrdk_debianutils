@@ -1,4 +1,4 @@
-debianutils (5.15) UNRELEASED; urgency=medium
+debianutils (5.15) experimental; urgency=medium
 
   [ Erik Gustafsson ]
   * Shellscript compatibility with BSD and Mac, for "which -s"
@@ -6,7 +6,7 @@ debianutils (5.15) UNRELEASED; urgency=medium
   [ Ileana Dumitrescu ]
   * d/tests/smoke: Update to test "which -s"
 
- -- Ileana Dumitrescu <ileanadumitrescu95@gmail.com>  Mon, 04 Dec 2023 20:26:09 +0200
+ -- Ileana Dumitrescu <ileanadumitrescu95@gmail.com>  Fri, 08 Dec 2023 20:16:01 +0200
 
 debianutils (5.14+nmu1) experimental; urgency=medium
 
