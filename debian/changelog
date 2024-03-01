@@ -8,6 +8,7 @@ debianutils (5.17) UNRELEASED; urgency=medium
   * d/tests/run-parts.test: Move run-parts testing here and add testing for
     the --exit-on-error option.
   * d/tests/smoke: Remove duplicate run-parts testing.
+  * acinclude.m4: Bump DEBIANUTILS_VERSION from 5.14 to 5.17.
 
  -- Ileana Dumitrescu <ileanadumitrescu95@gmail.com>  Fri, 01 Mar 2024 20:36:03 +0200
 
