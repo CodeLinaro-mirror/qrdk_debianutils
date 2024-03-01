@@ -1,4 +1,4 @@
-debianutils (5.17) UNRELEASED; urgency=medium
+debianutils (5.17) unstable; urgency=medium
 
   [ Patrick Brünn ]
   * run-parts.c: Forward last exit code to preserve exit status.
@@ -10,7 +10,7 @@ debianutils (5.17) UNRELEASED; urgency=medium
   * d/tests/smoke: Remove duplicate run-parts testing.
   * acinclude.m4: Bump DEBIANUTILS_VERSION from 5.14 to 5.17.
 
- -- Ileana Dumitrescu <ileanadumitrescu95@gmail.com>  Fri, 01 Mar 2024 20:36:03 +0200
+ -- Ileana Dumitrescu <ileanadumitrescu95@gmail.com>  Fri, 01 Mar 2024 21:08:45 +0200
 
 debianutils (5.16) unstable; urgency=medium
 
