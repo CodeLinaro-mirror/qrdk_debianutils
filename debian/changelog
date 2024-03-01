@@ -7,6 +7,7 @@ debianutils (5.17) UNRELEASED; urgency=medium
   * d/tests/control: Add run-parts.test to autopkgtests.
   * d/tests/run-parts.test: Move run-parts testing here and add testing for
     the --exit-on-error option.
+  * d/tests/smoke: Remove duplicate run-parts testing.
 
  -- Ileana Dumitrescu <ileanadumitrescu95@gmail.com>  Fri, 01 Mar 2024 20:36:03 +0200
 

@@ -4,28 +4,6 @@ set -e
 
 cd ${AUTOPKGTEST_TMP}
 
-# Testing run-parts
-run-parts --version
-run-parts --help
-
-mkdir Run-parts && cd Run-parts
-touch file executable1
-echo "#! /bin/sh" >> executable1
-echo "ls -la file" >> executable1
-cp executable1 executable2
-chmod 755 executable1 executable2
-
-list=$(run-parts --list .)
-echo "$list"
-test=$(run-parts --test .)
-echo "$test"
-if [ "$list" != "$test" ]; then
-	echo "Success! 'run-parts --test' only runs on executables"
-fi
-
-run-parts -v . 2>&1
-run-parts --report --reverse .
-
 # Testing which
 mkdir ../Which && cd ../Which
 which sh
