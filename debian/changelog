@@ -1,3 +1,10 @@
+debianutils (5.17) UNRELEASED; urgency=medium
+
+  [ Patrick Brünn ]
+  * run-parts.c: Forward last exit code to preserve exit status.
+
+ -- Ileana Dumitrescu <ileanadumitrescu95@gmail.com>  Fri, 01 Mar 2024 20:36:03 +0200
+
 debianutils (5.16) unstable; urgency=medium
 
   * Upload to unstable per request of Chris Hofstaedtler.
