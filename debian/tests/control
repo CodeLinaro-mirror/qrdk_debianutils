@@ -1,1 +1,1 @@
-Tests: smoke
+Tests: smoke, run-parts.test
