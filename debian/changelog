@@ -1,3 +1,10 @@
+debianutils (5.18) UNRELEASED; urgency=medium
+
+  [ Jean-Pierre Giraud ]
+  * po4a/po/fr.po: Updated french translations for manpages (Closes: #1065581).
+
+ -- Ileana Dumitrescu <ileanadumitrescu95@gmail.com>  Thu, 07 Mar 2024 21:21:45 +0200
+
 debianutils (5.17) unstable; urgency=medium
 
   [ Patrick Brünn ]
