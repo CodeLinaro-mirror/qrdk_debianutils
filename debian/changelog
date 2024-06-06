@@ -5,6 +5,7 @@ debianutils (5.18) UNRELEASED; urgency=medium
 
   [ Ileana Dumitrescu ]
   * d/control: Bump standards version from 4.6.2 to 4.7.0.
+  * acinclude.m4: Bump DEBIANUTILS_VERSION from 5.17 to 5.18.
 
  -- Ileana Dumitrescu <ileanadumitrescu95@gmail.com>  Thu, 07 Mar 2024 21:21:45 +0200
 
