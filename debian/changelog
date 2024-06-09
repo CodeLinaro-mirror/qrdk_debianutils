@@ -1,3 +1,11 @@
+debianutils (5.19) UNRELEASED; urgency=medium
+
+  [ Helmut Grohne ]
+  * update-shells: Avoid duplicate lines when package shells contain both
+    aliased and canonical shells. (Closes: #1072732)
+
+ -- Niels Thykier <niels@thykier.net>  Sun, 09 Jun 2024 07:17:41 +0000
+
 debianutils (5.18) unstable; urgency=medium
 
   [ Jean-Pierre Giraud ]
