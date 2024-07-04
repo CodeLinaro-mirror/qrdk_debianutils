@@ -1,4 +1,4 @@
-debianutils (5.20) UNRELEASED; urgency=medium
+debianutils (5.20) unstable; urgency=medium
 
   [ WHR ]
   * installkernel: Recognize "Image" as an uncompressed image basename
@@ -7,7 +7,7 @@ debianutils (5.20) UNRELEASED; urgency=medium
   [ Ileana Dumitrescu ]
   * acinclude.m4: Bump DEBIANUTILS_VERSION from 5.18 to 5.20.
 
- -- Ileana Dumitrescu <ileanadumitrescu95@gmail.com>  Thu, 04 Jul 2024 16:22:10 +0300
+ -- Ileana Dumitrescu <ileanadumitrescu95@gmail.com>  Thu, 04 Jul 2024 16:33:33 +0300
 
 debianutils (5.19) unstable; urgency=medium
 
