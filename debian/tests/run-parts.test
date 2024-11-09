@@ -8,7 +8,8 @@ cd ${AUTOPKGTEST_TMP}
 run-parts --version
 run-parts --help
 
-mkdir Run-parts && cd Run-parts
+mkdir Run-parts
+cd Run-parts
 touch file executable1
 echo "#! /bin/sh" >> executable1
 echo "ls -la file" >> executable1
