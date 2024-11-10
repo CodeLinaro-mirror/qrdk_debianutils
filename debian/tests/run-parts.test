@@ -1,12 +1,26 @@
 #!/bin/bash
 
-set -e
+set -eu
 
-cd ${AUTOPKGTEST_TMP}
+if [ -z ${AUTOPKGTEST_TMP+x} ]; then
+  if [ ! -e ./run-parts ]; then
+    echo "cannot find ./run-parts -- try running ./configure && make" >&2
+    exit 1
+  fi
+  # if AUTOPKGTEST_TMP is unset, assume that we want to use this script to test
+  # the compiled version of run-parts and not the installed one
+  AUTOPKGTEST_TMP="$(mktemp --directory --tmpdir debianutils.XXXXXXXXXX)"
+  trap 'echo deleting $AUTOPKGTEST_TMP>&2; rm -r -- "$AUTOPKGTEST_TMP"' INT TERM EXIT
+  RUN_PARTS="$(pwd)/run-parts"
+else
+  RUN_PARTS=/usr/bin/run-parts
+fi
+
+cd "${AUTOPKGTEST_TMP}"
 
 # Testing run-parts
-run-parts --version
-run-parts --help
+"$RUN_PARTS" --version
+"$RUN_PARTS" --help
 
 mkdir Run-parts
 cd Run-parts
@@ -16,22 +30,22 @@ echo "ls -la file" >> executable1
 cp executable1 executable2
 chmod 755 executable1 executable2
 
-list=$(run-parts --list .)
+list=$("$RUN_PARTS" --list .)
 echo "$list"
-test=$(run-parts --test .)
+test=$("$RUN_PARTS" --test .)
 echo "$test"
 if [ "$list" != "$test" ]; then
 	echo "Success! 'run-parts --test' only runs on executables"
 fi
 
-run-parts -v . 2>&1
-run-parts --report --reverse .
+"$RUN_PARTS" -v . 2>&1
+"$RUN_PARTS" --report --reverse .
 
 # Testing run-parts with scripts that fail
 echo "ls -la file-does-not-exist" >> executable1
 
 exitstatus=0
-run-parts -v --exit-on-error . 2>&1 || exitstatus="$?"
+"$RUN_PARTS" -v --exit-on-error . 2>&1 || exitstatus="$?"
 if [ $exitstatus -eq "2" ]; then
 	echo "Success! 'run-parts --exit-on-error' preserves the exit code"
 else
@@ -39,7 +53,7 @@ else
 	exit 1
 fi
 
-run-parts -v --exit-on-error . 2>&1 | tee -a exit_on_error_output.txt
+"$RUN_PARTS" -v --exit-on-error . 2>&1 | tee -a exit_on_error_output.txt
 exit_on_error_output=$(cat exit_on_error_output.txt)
 if [[ "$exit_on_error_output" = *executable2* ]]; then
 	echo "Fail! 'run-parts --exit-on-error' should not execute executable2"
