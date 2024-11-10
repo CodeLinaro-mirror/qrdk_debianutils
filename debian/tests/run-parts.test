@@ -28,16 +28,14 @@ run-parts -v . 2>&1
 run-parts --report --reverse .
 
 # Testing run-parts with scripts that fail
-set +e
-
 echo "ls -la file-does-not-exist" >> executable1
 
-run-parts -v --exit-on-error . 2>&1
-exitstatus="$?"
+exitstatus=0
+run-parts -v --exit-on-error . 2>&1 || exitstatus="$?"
 if [ $exitstatus -eq "2" ]; then
 	echo "Success! 'run-parts --exit-on-error' preserves the exit code"
 else
-	echo "Fail! 'run-parts --exit-on-error' exits with unexpected exit code"
+	echo "Fail! 'run-parts --exit-on-error' exits with unexpected exit code $exitstatus"
 	exit 1
 fi
 
