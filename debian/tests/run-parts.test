@@ -60,3 +60,15 @@ if [[ "$exit_on_error_output" = *executable2* ]]; then
 else
 	echo "Success! 'run-parts --exit-on-error' did not execute executable2"
 fi
+
+# create another directory where executable1 should override the failing
+# executable one with one that succeeds
+mkdir "${AUTOPKGTEST_TMP}/Run-parts2"
+cat << END > "${AUTOPKGTEST_TMP}/Run-parts2/executable1"
+#! /bin/sh
+ls -la "${AUTOPKGTEST_TMP}/Run-parts/file"
+END
+chmod 755 "${AUTOPKGTEST_TMP}/Run-parts2/executable1"
+
+# Run-parts2 (like /etc) takes precedence over Run-parts (like /usr)
+"$RUN_PARTS" -v --exit-on-error "${AUTOPKGTEST_TMP}/Run-parts2" "${AUTOPKGTEST_TMP}/Run-parts" 2>&1
