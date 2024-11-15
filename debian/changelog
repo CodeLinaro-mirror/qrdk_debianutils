@@ -1,4 +1,4 @@
-debianutils (5.21) UNRELEASED; urgency=medium
+debianutils (5.21) unstable; urgency=medium
 
   [Johannes Schauer Marin Rodrigues]
   * run-parts: Support uapi configuration_files_specification
@@ -8,7 +8,7 @@ debianutils (5.21) UNRELEASED; urgency=medium
   [Ileana Dumitrescu]
   * acinclude.m4: Bump DEBIANUTILS_VERSION from 5.20 to 5.21.
 
- -- Ileana Dumitrescu <ileanadumitrescu95@gmail.com>  Fri, 15 Nov 2024 16:45:21 +0200
+ -- Ileana Dumitrescu <ileanadumitrescu95@gmail.com>  Fri, 15 Nov 2024 17:48:10 +0200
 
 debianutils (5.20) unstable; urgency=medium
 
