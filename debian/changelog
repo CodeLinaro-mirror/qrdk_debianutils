@@ -5,6 +5,7 @@ debianutils (5.22) UNRELEASED; urgency=medium
 
   [Ileana Dumitrescu]
   * d/tests/run-parts.test: Extend testing of run-parts.
+  * d/control: Bump standards version from 4.7.0 to 4.7.2.
 
  -- Ileana Dumitrescu <ileanadumitrescu95@gmail.com>  Thu, 10 Apr 2025 17:19:29 +0300
 
