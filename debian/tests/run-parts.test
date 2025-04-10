@@ -72,3 +72,6 @@ chmod 755 "${AUTOPKGTEST_TMP}/Run-parts2/executable1"
 
 # Run-parts2 (like /etc) takes precedence over Run-parts (like /usr)
 "$RUN_PARTS" -v --exit-on-error "${AUTOPKGTEST_TMP}/Run-parts2" "${AUTOPKGTEST_TMP}/Run-parts" 2>&1
+
+# Run-parts3 does not exist, so it is skipped and processing continues
+"$RUN_PARTS" -v --exit-on-error "${AUTOPKGTEST_TMP}/Run-parts3" "${AUTOPKGTEST_TMP}/Run-parts2" 2>&1
