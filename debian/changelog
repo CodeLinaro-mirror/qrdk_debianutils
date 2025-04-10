@@ -1,3 +1,10 @@
+debianutils (5.22) UNRELEASED; urgency=medium
+
+  [Bastian Blank]
+  * run-parts: Fix failing on empty directories (Closes: #1102512).
+
+ -- Ileana Dumitrescu <ileanadumitrescu95@gmail.com>  Thu, 10 Apr 2025 17:19:29 +0300
+
 debianutils (5.21) unstable; urgency=medium
 
   [Johannes Schauer Marin Rodrigues]
