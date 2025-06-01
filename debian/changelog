@@ -1,3 +1,10 @@
+debianutils (5.23) UNRELEASED; urgency=medium
+
+  * installkernel: Add support for hooks under /usr/share/kernel/postinst.d
+    (Closes: #1107113)
+
+ -- Ben Hutchings <benh@debian.org>  Sun, 01 Jun 2025 20:17:41 +0200
+
 debianutils (5.22) unstable; urgency=medium
 
   [Bastian Blank]
