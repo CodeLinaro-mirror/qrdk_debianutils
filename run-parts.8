@@ -11,7 +11,8 @@ run\-parts \- run scripts or programs in a directory
 .SH SYNOPSIS
 .B run\-parts
 [\-\-test] [\-\-verbose] [\-\-debug] [\-\-report] [\-\-lsbsysinit] [\-\-regex=RE]
-[\-\-umask=umask] [\-\-arg=argument] [\-\-exit\-on\-error] [\-\-help]
+[\-\-umask=umask] [\-\-arg=argument] [\-\-after=PROG] [\-\-before=PROG]
+[\-\-exit\-on\-error] [\-\-help]
 [\-\-version] [\-\-list] [\-\-reverse] [\-\-] DIRECTORY [DIRECTORY ...]
 .PP
 .B run\-parts
@@ -108,6 +109,24 @@ pass
 to the scripts.  Use
 .B \-\-arg
 once for each argument you want passed.
+.TP
+.BI "\-A, \-\-after=" program
+run
+.I program
+after each script runs.  The program will be called with three
+arguments: script name, exit status, and total amount written to
+the output and error streams.  The last argument will always be 0
+unless the \-\-report option is also specified.  If this option is
+used multiple times, only the last one will take effect.  If the
+called program exits with an error code, it won't be called again.
+.TP
+.BI "\-B, \-\-before=" program
+run
+.I program
+before running each script.  The program will be called with one
+argument: the script name.  If this option is used multiple
+times, only the last one will take effect.  If the called program
+exits with an error code, it won't be called again.
 .TP
 .B "\-\-"
 specifies that this is the end of the options.  Any filename after
