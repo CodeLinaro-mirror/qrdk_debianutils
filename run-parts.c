@@ -712,7 +712,7 @@ int main(int argc, char *argv[])
       {0, 0, 0, 0}
     };
 
-    c = getopt_long(argc, argv, "u:ha:vV", long_options, &option_index);
+    c = getopt_long(argc, argv, "u:ha:vVd", long_options, &option_index);
     if (c == EOF)
       break;
     switch (c) {

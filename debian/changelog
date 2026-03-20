@@ -4,6 +4,7 @@ debianutils (5.24) UNRELEASED; urgency=medium
     debhelper-compat version from 13 to 14, and remove redundant
     field, Rules-Requires-Root: no.
   * acinclude.m4: Update DEBIANUTILS_VERSION to 5.24.
+  * run-parts.c: Recognise short option for --debug (Closes: #1131363).
 
  -- Ileana Dumitrescu <ileanadumitrescu95@gmail.com>  Wed, 26 Aug 2026 19:49:55 +0300
 
