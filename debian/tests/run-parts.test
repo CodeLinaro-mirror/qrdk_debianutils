@@ -67,6 +67,34 @@ else
 	echo "Success! 'run-parts --exit-on-error' did not execute executable2"
 fi
 
+touch "${AUTOPKGTEST_TMP}/trace-run-parts"
+cat << END > "${AUTOPKGTEST_TMP}/trace-run-parts"
+#! /bin/sh
+
+msg=""
+if [ "\$2" ]; then
+	action="finished"
+	if [ "\$2" != "0" ]; then
+		msg=", exit code \$2"
+	fi
+else
+	action="starting"
+fi
+
+echo "\$action \$1\$msg"
+END
+chmod 755 "${AUTOPKGTEST_TMP}/trace-run-parts"
+
+"$RUN_PARTS" -v --reverse --exit-on-error -B "${AUTOPKGTEST_TMP}/trace-run-parts" -A "${AUTOPKGTEST_TMP}/trace-run-parts" "${AUTOPKGTEST_TMP}/Run-parts" 2>&1  \
+  | tee -a "${AUTOPKGTEST_TMP}/exit_on_error_output.txt"
+exit_on_error_output=$(cat "${AUTOPKGTEST_TMP}/exit_on_error_output.txt")
+if [[ "$exit_on_error_output" = *starting*Run-parts/executable1*"cannot access"*finished*/Run-parts/executable1," exit code 2"* ]]; then
+	echo "Success! 'run-parts -B, -A' executed commands as expected"
+else
+	echo "Fail! 'run-parts -B, -A' did not execute commands as expected"
+	exit 1
+fi
+
 # create another directory where executable1 should override the failing
 # executable one with one that succeeds
 mkdir "${AUTOPKGTEST_TMP}/Run-parts2"

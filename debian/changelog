@@ -7,6 +7,7 @@ debianutils (5.24) UNRELEASED; urgency=medium
   * run-parts.c: Recognise short option for --debug (Closes: #1131363).
   * run-parts: Add options -A, --after and -B, --before for greater
     flexibility (Closes: #1131375).
+  * d/tests/run-parts.test: Extend testing of run-parts for new options.
 
  -- Ileana Dumitrescu <ileanadumitrescu95@gmail.com>  Wed, 26 Aug 2026 19:49:55 +0300
 
