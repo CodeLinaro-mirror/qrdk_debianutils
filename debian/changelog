@@ -1,4 +1,4 @@
-debianutils (5.24) UNRELEASED; urgency=medium
+debianutils (5.24) unstable; urgency=medium
 
   * d/control: Bump standards version from 4.7.2 to 4.7.4, bump
     debhelper-compat version from 13 to 14, and remove redundant
@@ -9,7 +9,7 @@ debianutils (5.24) UNRELEASED; urgency=medium
     flexibility (Closes: #1131375).
   * d/tests/run-parts.test: Extend testing of run-parts for new options.
 
- -- Ileana Dumitrescu <ileanadumitrescu95@gmail.com>  Wed, 26 Aug 2026 19:49:55 +0300
+ -- Ileana Dumitrescu <ileanadumitrescu95@gmail.com>  Thu, 27 Aug 2026 17:54:35 +0300
 
 debianutils (5.23.2) unstable; urgency=medium
 
